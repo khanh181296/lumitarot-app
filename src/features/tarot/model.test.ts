@@ -1,5 +1,14 @@
 import { DECK } from './deck'
-import { dailyCard, draw, elementBalance, hash, seededRandom, SPREADS, yesNoAnswer } from './model'
+import {
+  dailyCard,
+  dailyStreak,
+  draw,
+  elementBalance,
+  hash,
+  seededRandom,
+  SPREADS,
+  yesNoAnswer,
+} from './model'
 
 describe('tarot model', () => {
   it('draws different cards and can turn off reversals', () => {
@@ -43,5 +52,15 @@ describe('tarot model', () => {
     expect(SPREADS.celtic).toHaveLength(10)
     expect(DECK).toHaveLength(78)
     expect(hash('a')).not.toBe(hash('b'))
+  })
+})
+
+describe('daily streak', () => {
+  const now = new Date(2026, 9, 29, 9)
+  it('counts days in a row, even before today’s card is turned', () => {
+    const daily = { '2026-10-27': { revealed: true }, '2026-10-28': { revealed: true } }
+    expect(dailyStreak(daily, now)).toBe(2)
+    expect(dailyStreak({ ...daily, '2026-10-29': { revealed: true } }, now)).toBe(3)
+    expect(dailyStreak({ '2026-10-26': { revealed: true } }, now)).toBe(0)
   })
 })

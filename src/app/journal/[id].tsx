@@ -1,13 +1,21 @@
 import { router, useLocalSearchParams } from 'expo-router'
-import { Star, Trash2 } from 'lucide-react-native'
+import { Share2, Star, Trash2 } from 'lucide-react-native'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, TextInput, View } from 'react-native'
 
-import { dialog } from '@/components/feedback'
+import { dialog, toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Button, EmptyState, Icon, Text } from '@/components/ui'
-import { CardFace, CardMeaning, SPREADS, useTarotStore, yesNoAnswer } from '@/features/tarot'
+import {
+  CardFace,
+  CardMeaning,
+  cardText,
+  SPREADS,
+  useTarotStore,
+  yesNoAnswer,
+} from '@/features/tarot'
+import { shareText } from '@/lib/share'
 import { useThemeColors } from '@/lib/theme'
 
 const MAX_NOTE = 1000
@@ -29,6 +37,23 @@ export default function JournalEntryScreen() {
   }
 
   const positions = SPREADS[reading.spread]
+  const share = async () => {
+    const lines = reading.cards.map((drawn, index) => {
+      const text = cardText(drawn.id, i18n.language)
+      return `${index + 1}. ${t(`positions.${positions[index]!}`)}: ${text.name}${drawn.reversed ? ` (${t('tarot.reversed')})` : ''} — ${drawn.reversed ? text.reversed : text.upright}`
+    })
+    const message = [
+      `🔮 ${t(`spreads.${reading.spread}.name`)}`,
+      reading.question ? `“${reading.question}”` : '',
+      ...lines,
+      t('journal.shareFooter'),
+    ]
+      .filter(Boolean)
+      .join('\n\n')
+    const result = await shareText(message)
+    if (result === 'copied') toast.success(t('share.copied'))
+    if (result === 'failed') toast.error(t('share.failed'))
+  }
   const remove = async () => {
     const ok = await dialog.confirm({
       title: t('journal.deleteTitle'),
@@ -60,6 +85,14 @@ export default function JournalEntryScreen() {
         >
           <Icon as={Star} size={16} color={reading.favorite ? 'gold' : 'muted-foreground'} />
           <Text variant="label">{reading.favorite ? t('journal.starred') : t('journal.star')}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => void share()}
+          className="h-10 flex-row items-center gap-2 rounded-full border border-border px-4"
+        >
+          <Icon as={Share2} size={16} color="muted-foreground" />
+          <Text variant="label">{t('journal.share')}</Text>
         </Pressable>
       </View>
       {reading.question ? (

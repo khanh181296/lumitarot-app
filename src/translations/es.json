@@ -143,7 +143,9 @@
     "openCard": "Ver el significado completo",
     "noteLabel": "Tu nota de hoy",
     "notePlaceholder": "¿Qué te sugiere esta carta?",
-    "moreAbout": "Significado completo de esta carta"
+    "moreAbout": "Significado completo de esta carta",
+    "streak_one": "{{count}} día seguido",
+    "streak_other": "{{count}} días seguidos"
   },
   "spreads": {
     "title": "Elige una tirada",
@@ -287,7 +289,9 @@
     "delete": "Eliminar tirada",
     "deleteTitle": "¿Eliminar esta tirada?",
     "deleteBody": "Se quitará de tu diario.",
-    "missing": "Esta tirada ya no está."
+    "missing": "Esta tirada ya no está.",
+    "share": "Compartir",
+    "shareFooter": "Tirada hecha con Lumi Tarot"
   },
   "library": {
     "tab": "Biblioteca",
@@ -304,5 +308,9 @@
   "tarotSettings": {
     "reversals": "Usar cartas invertidas",
     "reversalsHint": "Cerca de un tercio de las cartas salen al revés, con su propio significado"
+  },
+  "share": {
+    "copied": "Copiado, pégalo donde quieras",
+    "failed": "No se pudo compartir ahora"
   }
 }

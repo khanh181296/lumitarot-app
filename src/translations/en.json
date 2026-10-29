@@ -143,7 +143,9 @@
     "openCard": "Open the full meaning",
     "noteLabel": "Your note for today",
     "notePlaceholder": "What does this card bring to mind?",
-    "moreAbout": "Full meaning of this card"
+    "moreAbout": "Full meaning of this card",
+    "streak_one": "{{count}} days in a row",
+    "streak_other": "{{count}} days in a row"
   },
   "spreads": {
     "title": "Choose a spread",
@@ -287,7 +289,9 @@
     "delete": "Delete reading",
     "deleteTitle": "Delete this reading?",
     "deleteBody": "It will be removed from your journal.",
-    "missing": "This reading is no longer here."
+    "missing": "This reading is no longer here.",
+    "share": "Share",
+    "shareFooter": "Drawn with Lumi Tarot"
   },
   "library": {
     "tab": "Card library",
@@ -304,5 +308,9 @@
   "tarotSettings": {
     "reversals": "Use reversed cards",
     "reversalsHint": "About a third of cards land upside down, with their own meaning"
+  },
+  "share": {
+    "copied": "Copied, paste it anywhere",
+    "failed": "Could not share right now"
   }
 }

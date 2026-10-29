@@ -95,3 +95,17 @@ export function elementBalance(cards: Drawn[]) {
   )[0]!
   return { counts, majors, dominant: dominant[1] > 0 ? dominant[0] : null }
 }
+
+/** Days in a row the card of the day was turned, counting back from today (or yesterday) */
+export function dailyStreak(daily: Record<string, { revealed: boolean }>, now = new Date()) {
+  const key = (d: Date) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+  const cursor = new Date(now.getFullYear(), now.getMonth(), now.getDate())
+  if (!daily[key(cursor)]?.revealed) cursor.setDate(cursor.getDate() - 1)
+  let count = 0
+  while (daily[key(cursor)]?.revealed) {
+    count++
+    cursor.setDate(cursor.getDate() - 1)
+  }
+  return count
+}

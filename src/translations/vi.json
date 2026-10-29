@@ -143,7 +143,9 @@
     "openCard": "Xem đầy đủ ý nghĩa",
     "noteLabel": "Ghi chú hôm nay",
     "notePlaceholder": "Lá bài này gợi cho bạn điều gì?",
-    "moreAbout": "Ý nghĩa đầy đủ của lá này"
+    "moreAbout": "Ý nghĩa đầy đủ của lá này",
+    "streak_one": "{{count}} ngày liên tiếp",
+    "streak_other": "{{count}} ngày liên tiếp"
   },
   "spreads": {
     "title": "Chọn kiểu trải bài",
@@ -287,7 +289,9 @@
     "delete": "Xoá lần trải này",
     "deleteTitle": "Xoá lần trải bài này?",
     "deleteBody": "Nó sẽ bị xoá khỏi nhật ký.",
-    "missing": "Lần trải bài này không còn nữa."
+    "missing": "Lần trải bài này không còn nữa.",
+    "share": "Chia sẻ",
+    "shareFooter": "Trải bài cùng Lumi Tarot"
   },
   "library": {
     "tab": "Thư viện bài",
@@ -304,5 +308,9 @@
   "tarotSettings": {
     "reversals": "Dùng lá ngược",
     "reversalsHint": "Khoảng một phần ba số lá sẽ ra ngược, với ý nghĩa riêng"
+  },
+  "share": {
+    "copied": "Đã chép, dán vào đâu cũng được",
+    "failed": "Chưa chia sẻ được, thử lại sau nhé"
   }
 }

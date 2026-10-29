@@ -143,7 +143,9 @@
     "openCard": "Voir la signification complète",
     "noteLabel": "Votre note du jour",
     "notePlaceholder": "Que vous inspire cette carte ?",
-    "moreAbout": "Signification complète de cette carte"
+    "moreAbout": "Signification complète de cette carte",
+    "streak_one": "{{count}} jour d’affilée",
+    "streak_other": "{{count}} jours d’affilée"
   },
   "spreads": {
     "title": "Choisissez un tirage",
@@ -287,7 +289,9 @@
     "delete": "Supprimer le tirage",
     "deleteTitle": "Supprimer ce tirage ?",
     "deleteBody": "Il sera retiré de votre journal.",
-    "missing": "Ce tirage n’existe plus."
+    "missing": "Ce tirage n’existe plus.",
+    "share": "Partager",
+    "shareFooter": "Tirage fait avec Lumi Tarot"
   },
   "library": {
     "tab": "Bibliothèque",
@@ -304,5 +308,9 @@
   "tarotSettings": {
     "reversals": "Utiliser les cartes inversées",
     "reversalsHint": "Environ un tiers des cartes sortent à l’envers, avec leur propre sens"
+  },
+  "share": {
+    "copied": "Copié, collez-le où vous voulez",
+    "failed": "Partage impossible pour le moment"
   }
 }

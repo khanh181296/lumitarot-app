@@ -10,7 +10,7 @@ import { playEffect } from '@/lib/sound'
 import { useThemeColors } from '@/lib/theme'
 import { entering, useToday } from '@/lib/utils'
 
-import { dailyCard } from '../model'
+import { dailyCard, dailyStreak } from '../model'
 import { useTarotStore } from '../store'
 import { CardMeaning } from './meaning'
 import { FlipCard } from './tarot-card'
@@ -34,6 +34,8 @@ export function TodayPage() {
     setNote(entry?.note ?? '')
   }
   const drawn = dailyCard(today, seed, reversals)
+  const daily = useTarotStore((state) => state.daily)
+  const streak = dailyStreak(daily)
   const revealed = entry?.revealed ?? false
   const date = new Intl.DateTimeFormat(i18n.language, {
     weekday: 'long',
@@ -60,6 +62,11 @@ export function TodayPage() {
         <Text tone="muted" className="capitalize">
           {date}
         </Text>
+        {streak > 1 && (
+          <Text variant="caption" className="text-gold">
+            {t('today.streak', { count: streak })}
+          </Text>
+        )}
       </View>
       <FlipCard
         drawn={drawn}
