@@ -8,9 +8,9 @@ Khi dùng {{APP}}, bạn đồng ý với các điều khoản này.
 
 {{APP}} dành cho mục đích cá nhân, phi thương mại. Không lạm dụng, cố tình phá hoại hay sao chép nội dung để làm sản phẩm cạnh tranh.
 
-## Sức khoẻ và an toàn
+## Để suy ngẫm và giải trí
 
-Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ.
+Các lần trải bài và ý nghĩa lá bài tarot trong ứng dụng chỉ để suy ngẫm và giải trí. Chúng không dự đoán tương lai và không phải lời khuyên y tế, tâm lý, pháp lý hay tài chính. Với những quyết định quan trọng, hãy tham khảo chuyên gia phù hợp.
 
 ## Nội dung
 

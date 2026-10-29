@@ -8,9 +8,9 @@ By using {{APP}} you agree to these terms.
 
 {{APP}} is provided for personal, non-commercial use. Do not misuse it, try to break it, or copy its content to build a competing product.
 
-## Health and safety
+## For reflection and entertainment
 
-Any health, nutrition or activity information in the app is general guidance, not medical advice. Talk to a doctor or other qualified professional before making changes to your diet, exercise or health routine, especially if you are pregnant, have a medical condition or are caring for a child.
+Tarot readings and card meanings in the app are for reflection and entertainment. They do not predict the future and are not medical, psychological, legal or financial advice. Make important decisions with the help of a qualified professional.
 
 ## Content
 
