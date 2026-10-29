@@ -223,7 +223,10 @@
     "majors_other": "Aparecen {{count}} Arcanos Mayores: grandes temas de vida están en juego.",
     "addNote": "Añadir una nota a esta tirada",
     "done": "Listo",
-    "disclaimer": "El tarot es para reflexionar y entretenerse, no sustituye el consejo médico, legal ni financiero."
+    "disclaimer": "El tarot es para reflexionar y entretenerse, no sustituye el consejo médico, legal ni financiero.",
+    "leaveTitle": "¿Salir de esta tirada?",
+    "leaveBody": "Aún no has dado la vuelta a tus cartas; la tirada no se guardará.",
+    "leave": "Salir"
   },
   "yesNo": {
     "yes": "Sí",

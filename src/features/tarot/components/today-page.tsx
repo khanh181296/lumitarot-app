@@ -26,7 +26,13 @@ export function TodayPage() {
   const seed = useTarotStore((state) => state.deviceSeed)
   const reversals = useTarotStore((state) => state.reversals)
   const entry = useTarotStore((state) => state.daily[today])
+  const [noteDay, setNoteDay] = useState(today)
   const [note, setNote] = useState(entry?.note ?? '')
+  // A new day brings its own empty note
+  if (noteDay !== today) {
+    setNoteDay(today)
+    setNote(entry?.note ?? '')
+  }
   const drawn = dailyCard(today, seed, reversals)
   const revealed = entry?.revealed ?? false
   const date = new Intl.DateTimeFormat(i18n.language, {
@@ -80,8 +86,10 @@ export function TodayPage() {
               placeholder={t('today.notePlaceholder')}
               placeholderTextColor={colors['muted-foreground']}
               selectionColor={colors.primary}
-              onChangeText={setNote}
-              onEndEditing={() => useTarotStore.getState().setDailyNote(today, note.trim())}
+              onChangeText={(value) => {
+                setNote(value)
+                useTarotStore.getState().setDailyNote(today, value)
+              }}
               className="min-h-24 rounded-2xl border border-border bg-card/60 p-4 font-sans text-base text-foreground"
               style={{ textAlignVertical: 'top' }}
             />

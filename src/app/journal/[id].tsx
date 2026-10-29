@@ -89,10 +89,10 @@ export default function JournalEntryScreen() {
         </Text>
         <TextInput
           value={note}
-          onChangeText={setNote}
-          onEndEditing={() =>
-            useTarotStore.getState().updateReading(reading.id, { note: note.trim() })
-          }
+          onChangeText={(value) => {
+            setNote(value)
+            useTarotStore.getState().updateReading(reading.id, { note: value })
+          }}
           maxLength={MAX_NOTE}
           multiline
           placeholder={t('journal.notePlaceholder')}

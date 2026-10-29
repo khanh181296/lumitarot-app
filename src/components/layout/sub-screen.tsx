@@ -12,7 +12,10 @@ export function SubScreen({
   subtitle,
   children,
   footer,
+  onBack,
 }: {
+  /** Runs instead of going straight back, e.g. to confirm leaving unsaved progress */
+  onBack?: () => void
   title: string
   subtitle?: string
   children: React.ReactNode
@@ -25,7 +28,7 @@ export function SubScreen({
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={t('common.back')}
-          onPress={() => router.back()}
+          onPress={onBack ?? (() => router.back())}
           className="size-11 items-center justify-center rounded-full bg-muted active:scale-90"
         >
           <Icon as={ArrowLeft} size={22} color="foreground" />

@@ -150,12 +150,18 @@
     "subtitle": "Gardez votre question en tête, puis choisissez le tirage qui lui convient.",
     "cards_one": "{{count}} carte",
     "cards_other": "{{count}} cartes",
-    "single": { "name": "Une carte", "about": "Un message rapide pour une question ou un moment." },
+    "single": {
+      "name": "Une carte",
+      "about": "Un message rapide pour une question ou un moment."
+    },
     "threeTime": {
       "name": "Passé, présent, futur",
       "about": "Comment vous en êtes arrivé là, où vous en êtes et où cela mène."
     },
-    "love": { "name": "Amour", "about": "Vous, l’autre personne et le lien entre vous." },
+    "love": {
+      "name": "Amour",
+      "about": "Vous, l’autre personne et le lien entre vous."
+    },
     "career": {
       "name": "Carrière",
       "about": "Votre situation au travail, le défi et l’issue probable."
@@ -164,7 +170,10 @@
       "name": "Esprit, corps, âme",
       "about": "Un regard sur votre être tout entier."
     },
-    "yesNo": { "name": "Oui ou non", "about": "Une carte répond à une question claire." },
+    "yesNo": {
+      "name": "Oui ou non",
+      "about": "Une carte répond à une question claire."
+    },
     "celtic": {
       "name": "Croix celtique",
       "about": "Le tirage classique en dix cartes pour explorer une question en profondeur."
@@ -214,7 +223,10 @@
     "majors_other": "{{count}} Arcanes majeurs apparaissent : de grands thèmes de vie sont à l’œuvre.",
     "addNote": "Ajouter une note à ce tirage",
     "done": "Terminé",
-    "disclaimer": "Le tarot sert à la réflexion et au divertissement ; il ne remplace pas un avis médical, juridique ou financier."
+    "disclaimer": "Le tarot sert à la réflexion et au divertissement ; il ne remplace pas un avis médical, juridique ou financier.",
+    "leaveTitle": "Quitter ce tirage ?",
+    "leaveBody": "Vos cartes ne sont pas encore retournées ; le tirage ne sera pas enregistré.",
+    "leave": "Quitter"
   },
   "yesNo": {
     "yes": "Oui",

@@ -223,7 +223,10 @@
     "majors_other": "{{count}} Major Arcana cards appear: big life themes are at work here.",
     "addNote": "Add a note to this reading",
     "done": "Done",
-    "disclaimer": "Tarot is for reflection and entertainment, not a substitute for medical, legal or financial advice."
+    "disclaimer": "Tarot is for reflection and entertainment, not a substitute for medical, legal or financial advice.",
+    "leaveTitle": "Leave this reading?",
+    "leaveBody": "Your cards have not been turned yet; the reading will not be saved.",
+    "leave": "Leave"
   },
   "yesNo": {
     "yes": "Yes",

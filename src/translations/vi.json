@@ -223,7 +223,10 @@
     "majors_other": "Có {{count}} lá Ẩn chính: những chủ đề lớn của cuộc đời đang tác động ở đây.",
     "addNote": "Thêm ghi chú cho lần trải này",
     "done": "Xong",
-    "disclaimer": "Tarot dùng để suy ngẫm và giải trí, không thay thế lời khuyên y tế, pháp lý hay tài chính."
+    "disclaimer": "Tarot dùng để suy ngẫm và giải trí, không thay thế lời khuyên y tế, pháp lý hay tài chính.",
+    "leaveTitle": "Bỏ lần trải này?",
+    "leaveBody": "Bạn chưa lật hết bài; lần trải này sẽ không được lưu.",
+    "leave": "Bỏ"
   },
   "yesNo": {
     "yes": "Có",

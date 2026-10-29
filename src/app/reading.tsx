@@ -1,8 +1,8 @@
 import * as Haptics from 'expo-haptics'
 import { router, useLocalSearchParams } from 'expo-router'
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, TextInput, useWindowDimensions, View } from 'react-native'
+import { BackHandler, Pressable, TextInput, useWindowDimensions, View } from 'react-native'
 import Animated, {
   Easing,
   FadeIn,
@@ -15,6 +15,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated'
 
+import { dialog } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Button, Text } from '@/components/ui'
 import {
@@ -60,6 +61,31 @@ export default function ReadingScreen() {
   const [savedId, setSavedId] = useState<string | null>(null)
 
   const allShown = shown.length > 0 && shown.every(Boolean)
+  // Cards drawn but the reading not kept yet: leaving would lose it
+  const midway = (step === 'pick' || step === 'reveal') && !savedId
+
+  const leave = useCallback(async () => {
+    if (
+      midway &&
+      !(await dialog.confirm({
+        title: t('reading.leaveTitle'),
+        message: t('reading.leaveBody'),
+        confirmLabel: t('reading.leave'),
+        destructive: true,
+      }))
+    ) {
+      return
+    }
+    router.back()
+  }, [midway, t])
+
+  useEffect(() => {
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
+      void leave()
+      return true
+    })
+    return () => subscription.remove()
+  }, [leave])
 
   const shuffle = () => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
@@ -104,7 +130,7 @@ export default function ReadingScreen() {
   const turnAll = () => show(shown.map(() => true))
 
   return (
-    <SubScreen title={t(`spreads.${spread}.name`)}>
+    <SubScreen title={t(`spreads.${spread}.name`)} onBack={() => void leave()}>
       {step === 'ask' && (
         <Animated.View entering={entering(FadeIn)} className="gap-5">
           <Text tone="muted" className="text-center">

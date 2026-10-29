@@ -158,7 +158,10 @@
       "name": "Passado, presente, futuro",
       "about": "Como você chegou aqui, onde está e para onde vai."
     },
-    "love": { "name": "Amor", "about": "Você, a outra pessoa e o laço entre vocês." },
+    "love": {
+      "name": "Amor",
+      "about": "Você, a outra pessoa e o laço entre vocês."
+    },
     "career": {
       "name": "Carreira",
       "about": "Sua situação no trabalho, o desafio e o resultado provável."
@@ -167,7 +170,10 @@
       "name": "Mente, corpo, espírito",
       "about": "Um olhar para o seu ser por inteiro."
     },
-    "yesNo": { "name": "Sim ou não", "about": "Uma carta responde a uma pergunta clara." },
+    "yesNo": {
+      "name": "Sim ou não",
+      "about": "Uma carta responde a uma pergunta clara."
+    },
     "celtic": {
       "name": "Cruz Celta",
       "about": "A tiragem clássica de dez cartas para olhar a fundo um assunto."
@@ -217,7 +223,10 @@
     "majors_other": "Aparecem {{count}} Arcanos Maiores: grandes temas da vida estão em jogo.",
     "addNote": "Adicionar uma nota a esta tiragem",
     "done": "Pronto",
-    "disclaimer": "O tarô é para reflexão e entretenimento; não substitui conselhos médicos, jurídicos ou financeiros."
+    "disclaimer": "O tarô é para reflexão e entretenimento; não substitui conselhos médicos, jurídicos ou financeiros.",
+    "leaveTitle": "Sair desta tiragem?",
+    "leaveBody": "Suas cartas ainda não foram viradas; a tiragem não será salva.",
+    "leave": "Sair"
   },
   "yesNo": {
     "yes": "Sim",
