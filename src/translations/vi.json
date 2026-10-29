@@ -33,7 +33,7 @@
       "dark": "Tối"
     },
     "reminders": "Nhắc mỗi ngày",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "remindersHint": "Nhắc buổi sáng để xem lá bài hôm nay",
     "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
     "privacy": "Quyền riêng tư quảng cáo",
     "premium": "{{app}} Plus",
@@ -50,8 +50,8 @@
     "about": "Giới thiệu"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Lá bài hôm nay đang chờ bạn 🔮",
+    "body": "Lật bài xem hôm nay mang đến điều gì nhé."
   },
   "validation": {
     "required": "Không được để trống"
@@ -89,82 +89,10 @@
     "comingSoon": "Gói Plus sẽ mở khi app lên store. Cảm ơn bạn đã chờ!",
     "active": "Bạn đang dùng Plus 💛"
   },
-  "body": {
-    "title": "Calo của tôi",
-    "hint": "Cho mình biết đôi chút về bạn, mình gợi ý nên ăn bao nhiêu mỗi ngày. Ăn để ngon, sống để khoẻ.",
-    "sex": "Giới tính",
-    "female": "Nữ",
-    "male": "Nam",
-    "age": "Tuổi",
-    "weightKg": "Cân nặng (kg)",
-    "weightLb": "Cân nặng (lb)",
-    "heightCm": "Chiều cao (cm)",
-    "heightFt": "Chiều cao (ft)",
-    "heightIn": "(in)",
-    "activity": "Bạn vận động thế nào?",
-    "activities": {
-      "sedentary": "Chủ yếu ngồi một chỗ",
-      "light": "Tập nhẹ 1–3 ngày/tuần",
-      "moderate": "Tập 3–5 ngày/tuần",
-      "active": "Tập nặng 6–7 ngày/tuần",
-      "veryActive": "Lao động chân tay hoặc tập 2 lần/ngày"
-    },
-    "goal": "Mục tiêu của bạn",
-    "goals": {
-      "lose": "Giảm cân",
-      "maintain": "Giữ cân",
-      "gain": "Tăng cân"
-    },
-    "calculate": "Tính ngay",
-    "invalid": "Tuổi 3–100, cao 80–230 cm, nặng 10–250 kg",
-    "dailyLabel": "Gợi ý cho bạn",
-    "kcalPerDay": "kcal mỗi ngày",
-    "snack": "Bữa phụ",
-    "protein": "Đạm",
-    "carbs": "Tinh bột",
-    "fat": "Chất béo",
-    "bmi": {
-      "under": "Thiếu cân",
-      "normal": "Bình thường",
-      "over": "Thừa cân",
-      "obese": "Béo phì"
-    },
-    "water": "Nước",
-    "perDay": "mỗi ngày",
-    "tipsTitle": "Thói quen nhỏ mà có võ",
-    "tips": {
-      "plate": "Nửa đĩa rau, một phần tư đạm, một phần tư cơm hoặc bún mì.",
-      "veg": "Mỗi ngày ăn rau củ quả nhiều màu.",
-      "slow": "Ăn chậm thôi, khoảng 20 phút cơ thể mới thấy no.",
-      "lose": "Giảm khoảng 0,5 kg mỗi tuần, nhanh hơn sẽ khó giữ.",
-      "gain": "Thêm một bữa phụ giàu đạm như sữa, trứng hay các loại hạt."
-    },
-    "edit": "Cập nhật thông tin",
-    "disclaimer": "Con số ước tính cho người trưởng thành khoẻ mạnh, không phải lời khuyên y tế và app không phải thiết bị y tế. Nếu đang mang thai, có bệnh lý, rối loạn ăn uống hoặc dưới 18 tuổi, hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
-    "fit": {
-      "light": "Nhẹ so với {{meal}} của bạn (≈{{budget, number}} kcal)",
-      "fits": "Vừa đẹp cho {{meal}} của bạn (≈{{budget, number}} kcal)",
-      "hearty": "Hơi nhiều cho {{meal}} của bạn (≈{{budget, number}} kcal)"
-    },
-    "shortcutTitle": "Mình nên ăn bao nhiêu?",
-    "shortcutSubtitle": "Tính calo mỗi ngày trong 30 giây",
-    "shortcutTarget": "Mục tiêu: {{count, number}} kcal mỗi ngày",
-    "fitShort": {
-      "light": "Hơi nhẹ",
-      "fits": "Vừa đẹp",
-      "hearty": "Hơi nhiều"
-    },
-    "underweightLose": "BMI của bạn đang dưới mức khoẻ mạnh nên app không gợi ý giảm cân. Hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng nhé.",
-    "estimateNote": "Ước tính theo nguyên liệu, thực tế có thể khác.",
-    "underThree": "Trẻ dưới 3 tuổi hãy hỏi bác sĩ nhi nhé: nhu cầu phụ thuộc tháng tuổi và chế độ bú.",
-    "growNote": "Dưới 18 tuổi cơ thể vẫn đang lớn, nên app gợi ý năng lượng cần để lớn khoẻ. Muốn thay đổi cân nặng, hãy hỏi bố mẹ và bác sĩ.",
-    "growing": "Đang lớn",
-    "growingHint": "Năng lượng để lớn khoẻ"
-  },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Bộ bài tarot bỏ túi: mỗi sáng một lá bài và nhiều kiểu trải cho mọi câu hỏi. Chọn ngôn ngữ của bạn.",
+    "remindersHint": "Nhắc lá bài hôm nay mỗi sáng",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -189,17 +117,189 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
-  "meals": {
-    "breakfast": "Bữa sáng",
-    "lunch": "Bữa trưa",
-    "dinner": "Bữa tối"
-  },
   "about": {
     "version": "Phiên bản {{version}}",
     "madeBy": "Được làm với 💛 bởi Wellbits Studio"
+  },
+  "pages": {
+    "today": "Hôm nay",
+    "spreads": "Trải bài",
+    "journal": "Nhật ký"
+  },
+  "tarot": {
+    "upright": "Xuôi",
+    "reversed": "Ngược",
+    "love": "Tình yêu",
+    "work": "Công việc & tiền bạc",
+    "advice": "Lời khuyên",
+    "element": "Nguyên tố",
+    "astrology": "Chiêm tinh",
+    "yesNo": "Có hay không"
+  },
+  "today": {
+    "title": "Lá bài hôm nay",
+    "hint": "Hít một hơi thật sâu, nghĩ về ngày hôm nay, rồi chạm vào lá bài để lật.",
+    "tapToReveal": "Lật lá bài hôm nay",
+    "openCard": "Xem đầy đủ ý nghĩa",
+    "noteLabel": "Ghi chú hôm nay",
+    "notePlaceholder": "Lá bài này gợi cho bạn điều gì?",
+    "moreAbout": "Ý nghĩa đầy đủ của lá này"
+  },
+  "spreads": {
+    "title": "Chọn kiểu trải bài",
+    "subtitle": "Giữ câu hỏi trong đầu, rồi chọn kiểu trải phù hợp.",
+    "cards_one": "{{count}} lá",
+    "cards_other": "{{count}} lá",
+    "single": {
+      "name": "Một lá",
+      "about": "Thông điệp nhanh cho một câu hỏi hay một khoảnh khắc."
+    },
+    "threeTime": {
+      "name": "Quá khứ, hiện tại, tương lai",
+      "about": "Vì sao bạn ở đây, bạn đang đứng đâu và mọi thứ sẽ đi về đâu."
+    },
+    "love": {
+      "name": "Tình yêu",
+      "about": "Bạn, người kia và sợi dây giữa hai người."
+    },
+    "career": {
+      "name": "Sự nghiệp",
+      "about": "Tình hình công việc, thử thách và kết quả có thể xảy ra."
+    },
+    "mindBodySpirit": {
+      "name": "Tâm trí, cơ thể, tinh thần",
+      "about": "Lắng nghe toàn bộ con người bạn."
+    },
+    "yesNo": {
+      "name": "Có hay không",
+      "about": "Một lá bài trả lời một câu hỏi rõ ràng."
+    },
+    "celtic": {
+      "name": "Celtic Cross",
+      "about": "Kiểu trải 10 lá kinh điển để nhìn sâu vào một vấn đề."
+    }
+  },
+  "positions": {
+    "card": "Thông điệp",
+    "past": "Quá khứ",
+    "present": "Hiện tại",
+    "future": "Tương lai",
+    "you": "Bạn",
+    "them": "Người kia",
+    "connection": "Mối liên kết",
+    "situation": "Tình hình",
+    "challenge": "Thử thách",
+    "outcome": "Kết quả",
+    "mind": "Tâm trí",
+    "body": "Cơ thể",
+    "spirit": "Tinh thần",
+    "answer": "Câu trả lời",
+    "foundation": "Nền tảng",
+    "goal": "Điều bạn hướng tới",
+    "nearFuture": "Tương lai gần",
+    "self": "Bản thân",
+    "surroundings": "Người xung quanh",
+    "hopesFears": "Hy vọng và nỗi sợ"
+  },
+  "reading": {
+    "question": "Câu hỏi của bạn (không bắt buộc)",
+    "questionYesNo": "Câu hỏi có/không của bạn",
+    "placeholder": "Mình cần biết gì về…",
+    "placeholderYesNo": "Mình có nên…?",
+    "questionHint": "Câu hỏi mở cho kết quả tốt nhất: “Mình nên tập trung vào điều gì?” thay vì “Chuyện đó có xảy ra không?”.",
+    "shuffle": "Xáo bài",
+    "shuffling": "Đang xáo bài…",
+    "reshuffle": "Xáo lại",
+    "pickCards_one": "Chọn thêm {{count}} lá",
+    "pickCards_other": "Chọn {{count}} lá",
+    "cardSlot": "Lá thứ {{number}}",
+    "tapToTurn": "Chạm vào từng lá để lật",
+    "turnAll": "Lật tất cả",
+    "turnCard": "Lật lá ở vị trí {{position}}",
+    "answerTitle": "Lá bài trả lời",
+    "summaryTitle": "Nhìn tổng thể cả trải bài",
+    "summaryBalanced": "Các nguyên tố cân bằng: không có lực nào lấn át trong câu hỏi này.",
+    "majors_one": "Có 1 lá Ẩn chính: điều này chạm đến một chương quan trọng trong đời bạn.",
+    "majors_other": "Có {{count}} lá Ẩn chính: những chủ đề lớn của cuộc đời đang tác động ở đây.",
+    "addNote": "Thêm ghi chú cho lần trải này",
+    "done": "Xong",
+    "disclaimer": "Tarot dùng để suy ngẫm và giải trí, không thay thế lời khuyên y tế, pháp lý hay tài chính."
+  },
+  "yesNo": {
+    "yes": "Có",
+    "no": "Không",
+    "maybe": "Có thể",
+    "yesHint": "Năng lượng đang đứng về phía bạn.",
+    "noHint": "Chưa phải lúc, hoặc chưa phải cách này.",
+    "maybeHint": "Còn tuỳ vào điều bạn làm tiếp theo."
+  },
+  "elements": {
+    "fire": "Lửa",
+    "water": "Nước",
+    "air": "Khí",
+    "earth": "Đất",
+    "fireReading": "Lửa dẫn dắt trải bài này: đam mê, hành động và quyết tâm. Hãy tiến lên, nhưng tránh vội vàng.",
+    "waterReading": "Nước dẫn dắt trải bài này: cảm xúc, các mối quan hệ và trực giác là trọng tâm.",
+    "airReading": "Khí dẫn dắt trải bài này: suy nghĩ, lời nói và quyết định. Sự sáng suốt là chìa khoá.",
+    "earthReading": "Đất dẫn dắt trải bài này: tiền bạc, công việc, sức khoẻ và nhà cửa. Bước đi thực tế là quan trọng nhất."
+  },
+  "astro": {
+    "sun": "Mặt Trời",
+    "moon": "Mặt Trăng",
+    "mercury": "Sao Thuỷ",
+    "venus": "Sao Kim",
+    "mars": "Sao Hoả",
+    "jupiter": "Sao Mộc",
+    "saturn": "Sao Thổ",
+    "uranus": "Sao Thiên Vương",
+    "neptune": "Sao Hải Vương",
+    "pluto": "Sao Diêm Vương",
+    "aries": "Bạch Dương",
+    "taurus": "Kim Ngưu",
+    "gemini": "Song Tử",
+    "cancer": "Cự Giải",
+    "leo": "Sư Tử",
+    "virgo": "Xử Nữ",
+    "libra": "Thiên Bình",
+    "scorpio": "Bọ Cạp",
+    "sagittarius": "Nhân Mã",
+    "capricorn": "Ma Kết",
+    "aquarius": "Bảo Bình",
+    "pisces": "Song Ngư",
+    "fire": "Lửa",
+    "water": "Nước",
+    "air": "Khí",
+    "earth": "Đất"
+  },
+  "journal": {
+    "tab": "Nhật ký",
+    "emptyTitle": "Chưa có lần trải bài nào",
+    "emptyBody": "Các lần trải bài được lưu ở đây để bạn xem lại mọi chuyện đã diễn ra thế nào.",
+    "favorites": "Đã đánh dấu",
+    "noFavorites": "Đánh dấu sao một lần trải để giữ ở đây.",
+    "star": "Đánh dấu",
+    "starred": "Đã đánh dấu",
+    "noteLabel": "Suy ngẫm của bạn",
+    "notePlaceholder": "Những lá bài này nói gì với câu hỏi của bạn?",
+    "delete": "Xoá lần trải này",
+    "deleteTitle": "Xoá lần trải bài này?",
+    "deleteBody": "Nó sẽ bị xoá khỏi nhật ký.",
+    "missing": "Lần trải bài này không còn nữa."
+  },
+  "library": {
+    "tab": "Thư viện bài",
+    "major": "Ẩn chính (Major Arcana)",
+    "suits": {
+      "wands": "Gậy",
+      "cups": "Cốc",
+      "swords": "Kiếm",
+      "pentacles": "Tiền"
+    },
+    "majorNote": "Các lá Ẩn chính nói về những bài học lớn và bước ngoặt của cuộc đời.",
+    "minorNote": "Một lá chất {{suit}}: các lá Ẩn phụ mô tả đời sống thường ngày."
+  },
+  "tarotSettings": {
+    "reversals": "Dùng lá ngược",
+    "reversalsHint": "Khoảng một phần ba số lá sẽ ra ngược, với ý nghĩa riêng"
   }
 }

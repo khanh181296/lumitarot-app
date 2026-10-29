@@ -1,0 +1,156 @@
+import type { Rank } from '../deck'
+import type { CardText } from './types'
+
+export const VI_SWORDS: Record<Rank, CardText> = {
+  ace: {
+    name: 'Ách Kiếm',
+    up: ['sáng suốt', 'đột phá', 'sự thật', 'trí óc sắc bén'],
+    rev: ['rối trí', 'thông tin sai', 'suy nghĩ mù mờ', 'lời nói làm tổn thương'],
+    upright:
+      'Sương mù tan đi. Một ý tưởng rõ ràng, một sự thật thẳng thắn hay một bước đột phá cắt xuyên qua sự rối rắm.',
+    reversed:
+      'Suy nghĩ còn rối hoặc lời nói cứa quá sâu. Tìm hiểu đủ sự thật trước khi quyết định.',
+    love: 'Một cuộc nói chuyện thẳng thắn làm mọi thứ nhẹ nhõm.',
+    work: 'Ý tưởng mới hoặc quyết định được đưa ra rõ ràng.',
+    advice: 'Nói sự thật một cách rõ ràng và tử tế.',
+  },
+  '2': {
+    name: 'Hai Kiếm',
+    up: ['do dự', 'bế tắc', 'lựa chọn khó', 'né tránh'],
+    rev: ['quá nhiều thông tin', 'rối bời', 'cuối cùng cũng chọn', 'chọn cái ít tệ hơn'],
+    upright: 'Bịt mắt, cầm hai thanh kiếm. Bạn đang né một lựa chọn, mong nó tự giải quyết.',
+    reversed: 'Quá nhiều ý kiến làm càng khó chọn. Tháo khăn bịt mắt ra và quyết định đi.',
+    love: 'Phân vân giữa hai lựa chọn hoặc né một cuộc nói chuyện.',
+    work: 'Một quyết định khó không thể chờ mãi.',
+    advice: 'Nhìn cả hai phía, rồi chọn.',
+  },
+  '3': {
+    name: 'Ba Kiếm',
+    up: ['tan vỡ', 'đau buồn', 'sự thật đau lòng', 'sầu muộn'],
+    rev: ['chữa lành', 'tha thứ', 'buông nỗi đau', 'hồi phục'],
+    upright:
+      'Một sự thật đau lòng hay mất mát xuyên qua trái tim. Cho phép mình được đau; đó là cách vết thương lành.',
+    reversed: 'Điều tệ nhất đang qua. Bạn đang học cách tha thứ và buông nỗi đau xuống.',
+    love: 'Đau lòng, chia xa hoặc một sự thật làm tổn thương.',
+    work: 'Thất vọng hoặc lời phê bình nặng; học hỏi và đứng dậy.',
+    advice: 'Cứ để nước mắt rơi; chữa lành sẽ tới.',
+  },
+  '4': {
+    name: 'Bốn Kiếm',
+    up: ['nghỉ ngơi', 'hồi phục', 'thiền định', 'lui về'],
+    rev: ['bồn chồn', 'kiệt sức', 'trì trệ', 'trở lại hành động'],
+    upright:
+      'Đến lúc nghỉ. Bốn Kiếm mang lại sự hồi phục, tĩnh lặng và khoảng dừng để lấy lại sức.',
+    reversed: 'Bạn đã cố mãi mà không nghỉ, hoặc đã đến lúc đứng dậy sau một quãng dừng dài.',
+    love: 'Khoảng lặng để suy nghĩ; cho nhau chút không gian.',
+    work: 'Nghỉ trước khi kiệt sức; lên kế hoạch trong yên lặng.',
+    advice: 'Nghỉ ngơi cũng là một phần công việc.',
+  },
+  '5': {
+    name: 'Năm Kiếm',
+    up: ['xung đột', 'thắng mà mất', 'căng thẳng', 'phản bội'],
+    rev: ['làm hoà', 'chuộc lỗi', 'oán giận cũ', 'bỏ đi'],
+    upright: 'Có người thắng, nhưng ai cũng mất gì đó. Hãy tự hỏi trận này có đáng không.',
+    reversed: 'Sẵn sàng làm hoà hoặc rời khỏi một cuộc tranh cãi cay đắng.',
+    love: 'Cãi nhau vì sĩ diện; chọn tử tế thay vì chọn thắng.',
+    work: 'Đấu đá nơi công sở và thắng không công bằng; giữ sự chính trực.',
+    advice: 'Không phải trận nào cũng đáng thắng.',
+  },
+  '6': {
+    name: 'Sáu Kiếm',
+    up: ['chuyển tiếp', 'bước tiếp', 'di chuyển', 'vùng nước lặng'],
+    rev: ['mắc kẹt', 'việc dang dở', 'chống thay đổi', 'hành lý cũ'],
+    upright: 'Sang bờ bình yên hơn. Bạn đang để lại rắc rối phía sau và hướng tới nơi tốt hơn.',
+    reversed: 'Bạn muốn đi tiếp nhưng có gì đó còn níu. Giải quyết nó để có thể rời đi.',
+    love: 'Cùng nhau vượt qua giai đoạn khó, hoặc bước tiếp một mình.',
+    work: 'Đổi việc hay nơi làm việc để yên ổn hơn.',
+    advice: 'Cứ chèo tiếp; phía trước nước lặng.',
+  },
+  '7': {
+    name: 'Bảy Kiếm',
+    up: ['lừa dối', 'chiến thuật', 'giấu giếm', 'thoát tội'],
+    rev: ['thú nhận', 'lương tâm', 'bị phát hiện', 'nghĩ lại'],
+    upright:
+      'Có người lén mang kiếm đi. Cẩn thận sự gian dối, hoặc xem chính mình có đang đi tắt không.',
+    reversed: 'Bí mật lộ ra, hoặc lương tâm cắn rứt đòi bạn phải trung thực.',
+    love: 'Cảm xúc bị giấu hoặc thiếu trung thực; niềm tin cần được chứng minh.',
+    work: 'Khéo léo nhưng trung thực; bảo vệ ý tưởng của bạn.',
+    advice: 'Chơi khôn, nhưng chơi đẹp.',
+  },
+  '8': {
+    name: 'Tám Kiếm',
+    up: ['mắc kẹt', 'tự giới hạn', 'bất lực', 'sợ hãi'],
+    rev: ['tự do', 'góc nhìn mới', 'chấp nhận bản thân', 'giải thoát'],
+    upright:
+      'Bị trói và bịt mắt, nhưng những thanh kiếm không chắn lối đi. Cái bẫy phần lớn nằm trong tâm trí.',
+    reversed: 'Bạn đang tháo từng nút thắt. Tự do bắt đầu từ một suy nghĩ mới.',
+    love: 'Thấy bế tắc; bạn có nhiều lựa chọn hơn mình nghĩ.',
+    work: 'Niềm tin giới hạn kìm bạn lại; hãy bước một bước nhỏ.',
+    advice: 'Tháo khăn bịt mắt ra.',
+  },
+  '9': {
+    name: 'Chín Kiếm',
+    up: ['lo âu', 'bất an', 'mất ngủ', 'sợ hãi'],
+    rev: ['hy vọng', 'tìm người chia sẻ', 'tuyệt vọng vơi đi', 'đối diện nỗi sợ'],
+    upright:
+      'Lo lắng khiến bạn thức trắng. Phần lớn nỗi sợ này to hơn trong bóng tối so với ban ngày.',
+    reversed: 'Phần tệ nhất của nỗi lo đang qua. Tâm sự với ai đó sẽ giúp bạn.',
+    love: 'Nghĩ quá nhiều; hãy hỏi thay vì tưởng tượng điều tồi tệ.',
+    work: 'Căng thẳng vì việc; chia nhỏ ra từng bước.',
+    advice: 'Chia sẻ nỗi lo; nó sẽ nhẹ đi.',
+  },
+  '10': {
+    name: 'Mười Kiếm',
+    up: ['chạm đáy', 'kết thúc', 'phản bội', 'khép lại đau đớn'],
+    rev: ['hồi phục', 'tái sinh', 'không chịu kết thúc', 'sống sót'],
+    upright: 'Đã kết thúc, và đau. Nhưng trời đã hửng sáng: từ đây chỉ còn đi lên.',
+    reversed: 'Bạn đã sống sót qua điều tệ nhất và đang dần đứng dậy.',
+    love: 'Một kết thúc đau đớn nhường chỗ cho chữa lành.',
+    work: 'Sụp đổ hay mất mát; xây lại bằng bài học có được.',
+    advice: 'Hãy để nó kết thúc; bình minh sẽ tới.',
+  },
+  page: {
+    name: 'Tiểu Đồng Kiếm',
+    up: ['tò mò', 'ý tưởng mới', 'cảnh giác', 'ham học'],
+    rev: ['buôn chuyện', 'chỉ nói không làm', 'nói vội', 'phòng thủ'],
+    upright: 'Sắc sảo, tò mò và nhanh nhạy. Tiểu Đồng Kiếm đặt câu hỏi và quan sát kỹ.',
+    reversed: 'Lời nói đi trước suy nghĩ. Cẩn thận chuyện thị phi và nghĩ trước khi nói.',
+    love: 'Trò chuyện sôi nổi; nói đúng điều bạn muốn nói.',
+    work: 'Học hỏi, nghiên cứu và đặt câu hỏi hay.',
+    advice: 'Giữ sự tò mò và tỉnh táo.',
+  },
+  knight: {
+    name: 'Hiệp Sĩ Kiếm',
+    up: ['tham vọng', 'hành động', 'nghĩ nhanh', 'quyết liệt'],
+    rev: ['liều lĩnh', 'nóng vội', 'thiếu tế nhị', 'kiệt sức'],
+    upright:
+      'Lao lên với tốc độ tối đa. Tham vọng và thẳng thắn, Hiệp Sĩ theo đuổi mục tiêu đến cùng.',
+    reversed: 'Lao lên mà không nghĩ sẽ làm người khác tổn thương. Chậm lại và nhắm cho kỹ.',
+    love: 'Nhanh và mãnh liệt; hãy dành thời gian lắng nghe.',
+    work: 'Quyết liệt và hành động nhanh; để ý cách đối xử với người khác.',
+    advice: 'Đi nhanh, nhưng nghĩ trước.',
+  },
+  queen: {
+    name: 'Hoàng Hậu Kiếm',
+    up: ['ranh giới rõ ràng', 'độc lập', 'thẳng thắn', 'tinh tường'],
+    rev: ['lạnh lùng', 'cay đắng', 'khắc nghiệt', 'đóng lòng'],
+    upright:
+      'Bà nhìn thấu mọi thứ. Hoàng Hậu Kiếm thẳng thắn, công bằng và rõ ràng về điều mình chấp nhận.',
+    reversed: 'Lời nói sắc hay một tổn thương cũ khiến bạn lạnh đi. Hãy để hơi ấm quay lại.',
+    love: 'Tình yêu thẳng thắn với ranh giới rõ ràng.',
+    work: 'Phán đoán công bằng, giao tiếp rõ ràng, độc lập.',
+    advice: 'Nói thẳng, kèm sự tử tế.',
+  },
+  king: {
+    name: 'Vua Kiếm',
+    up: ['trí tuệ', 'uy quyền', 'sự thật', 'tư duy sáng suốt'],
+    rev: ['thao túng', 'tàn nhẫn', 'lạm quyền', 'tư duy cứng nhắc'],
+    upright:
+      'Lý trí và công bằng làm chủ. Vua Kiếm quyết định bằng một cái đầu tỉnh táo và có đạo đức.',
+    reversed:
+      'Trí thông minh bị dùng để kiểm soát hay làm tổn thương. Xem lại đạo đức đằng sau lý lẽ.',
+    love: 'Người bạn đời lý trí; nhớ bày tỏ cả cảm xúc.',
+    work: 'Chiến lược, luật pháp, chuyên môn và lãnh đạo công tâm.',
+    advice: 'Quyết bằng đầu óc tỉnh táo và trái tim công bằng.',
+  },
+}

@@ -3,12 +3,15 @@ import '@/lib/theme/interop'
 import '@/lib/i18n'
 
 import {
-  Nunito_500Medium,
-  Nunito_600SemiBold,
-  Nunito_700Bold,
-  Nunito_800ExtraBold,
+  CormorantGaramond_600SemiBold,
+  CormorantGaramond_700Bold,
+} from '@expo-google-fonts/cormorant-garamond'
+import {
+  Jost_400Regular,
+  Jost_500Medium,
+  Jost_600SemiBold,
   useFonts,
-} from '@expo-google-fonts/nunito'
+} from '@expo-google-fonts/jost'
 import { type Href, router, Stack, useNavigationContainerRef, usePathname } from 'expo-router'
 import * as SplashScreen from 'expo-splash-screen'
 import { useEffect } from 'react'
@@ -45,10 +48,11 @@ function RootLayout() {
   const remindersEnabled = useAppStore((state) => state.remindersEnabled)
   const plus = usePremium((state) => state.plus)
   const [fontsLoaded, fontError] = useFonts({
-    Nunito_500Medium,
-    Nunito_600SemiBold,
-    Nunito_700Bold,
-    Nunito_800ExtraBold,
+    CormorantGaramond_600SemiBold,
+    CormorantGaramond_700Bold,
+    Jost_400Regular,
+    Jost_500Medium,
+    Jost_600SemiBold,
   })
   useOtaUpdates()
 
@@ -90,7 +94,9 @@ function RootLayout() {
     <AppProviders>
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(app)" />
-        <Stack.Screen name="body" />
+        <Stack.Screen name="reading" />
+        <Stack.Screen name="journal/[id]" />
+        <Stack.Screen name="card/[id]" />
         <Stack.Screen name="about" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />

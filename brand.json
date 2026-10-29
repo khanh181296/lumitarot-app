@@ -1,13 +1,13 @@
 {
-  "name": "Wellbits App",
-  "slug": "wellbits-app",
-  "scheme": "wellbits-app",
-  "package": "com.khanhduc.wellbitsapp",
-  "color": "#FF7E55",
-  "emoji": "✨",
-  "reminderTimes": ["09:00", "20:00"],
+  "name": "Lumi Tarot",
+  "slug": "lumitarot",
+  "scheme": "lumitarot",
+  "package": "com.khanhduc.lumitarot",
+  "color": "#3A0D1E",
+  "emoji": "🔮",
+  "reminderTimes": ["08:30"],
   "tabEmoji": {
-    "index": "🏠",
+    "index": "🔮",
     "settings": "⚙️"
   }
 }

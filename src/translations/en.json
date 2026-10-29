@@ -33,7 +33,7 @@
       "dark": "Dark"
     },
     "reminders": "Daily reminder",
-    "remindersHint": "A gentle nudge every day",
+    "remindersHint": "A morning reminder for your card of the day",
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
     "premium": "{{app}} Plus",
@@ -50,8 +50,8 @@
     "about": "About"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Your card of the day is waiting 🔮",
+    "body": "Turn it over and see what today holds."
   },
   "validation": {
     "required": "This field is required"
@@ -89,82 +89,10 @@
     "comingSoon": "Plus opens once the app is on the store. Thanks for your patience!",
     "active": "You're a Plus member 💛"
   },
-  "body": {
-    "title": "My calories",
-    "hint": "Tell us a little about you and we suggest how much to eat each day. Tasty food, healthy you.",
-    "sex": "Sex",
-    "female": "Female",
-    "male": "Male",
-    "age": "Age",
-    "weightKg": "Weight (kg)",
-    "weightLb": "Weight (lb)",
-    "heightCm": "Height (cm)",
-    "heightFt": "Height (ft)",
-    "heightIn": "(in)",
-    "activity": "How active are you?",
-    "activities": {
-      "sedentary": "Mostly sitting",
-      "light": "Light exercise 1–3 days/week",
-      "moderate": "Exercise 3–5 days/week",
-      "active": "Hard exercise 6–7 days/week",
-      "veryActive": "Physical job or training twice a day"
-    },
-    "goal": "Your goal",
-    "goals": {
-      "lose": "Lose weight",
-      "maintain": "Stay as I am",
-      "gain": "Gain weight"
-    },
-    "calculate": "Calculate",
-    "invalid": "Age 3–100, height 80–230 cm, weight 10–250 kg",
-    "dailyLabel": "Suggested for you",
-    "kcalPerDay": "kcal per day",
-    "snack": "Snack",
-    "protein": "Protein",
-    "carbs": "Carbs",
-    "fat": "Fat",
-    "bmi": {
-      "under": "Underweight",
-      "normal": "Healthy",
-      "over": "Overweight",
-      "obese": "Obese"
-    },
-    "water": "Water",
-    "perDay": "per day",
-    "tipsTitle": "Little habits that help",
-    "tips": {
-      "plate": "Fill half the plate with vegetables, a quarter with protein, a quarter with rice or noodles.",
-      "veg": "Aim for colorful vegetables and fruit every day.",
-      "slow": "Eat slowly; it takes about 20 minutes to feel full.",
-      "lose": "Lose about 0.5 kg a week; going faster is hard to keep up.",
-      "gain": "Add an extra snack with protein, like milk, eggs or nuts."
-    },
-    "edit": "Update my info",
-    "disclaimer": "An estimate for healthy adults, not medical advice, and the app is not a medical device. If you are pregnant, have a health condition or an eating disorder, or are under 18, ask a doctor or dietitian.",
-    "fit": {
-      "light": "Light for your {{meal}} (≈{{budget, number}} kcal)",
-      "fits": "Just right for your {{meal}} (≈{{budget, number}} kcal)",
-      "hearty": "Hearty for your {{meal}} (≈{{budget, number}} kcal)"
-    },
-    "shortcutTitle": "How much should I eat?",
-    "shortcutSubtitle": "Get your daily calories in 30 seconds",
-    "shortcutTarget": "Your goal: {{count, number}} kcal a day",
-    "fitShort": {
-      "light": "A bit light",
-      "fits": "Just right",
-      "hearty": "Hearty"
-    },
-    "underweightLose": "Your BMI is already below the healthy range, so we don’t suggest losing weight. Please talk to a doctor or dietitian.",
-    "estimateNote": "Estimated from the ingredients; actual values vary.",
-    "underThree": "For children under 3, please ask a paediatrician: their needs depend on age in months and feeding.",
-    "growNote": "Under 18 you are still growing, so we show the energy you need to grow well. To change your weight, talk with your parents and a doctor.",
-    "growing": "Growing",
-    "growingHint": "Energy to grow well"
-  },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Your pocket tarot deck: a card each morning and spreads for every question. Pick your language.",
+    "remindersHint": "Your card of the day, each morning",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -189,17 +117,189 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
-  "meals": {
-    "breakfast": "Breakfast",
-    "lunch": "Lunch",
-    "dinner": "Dinner"
-  },
   "about": {
     "version": "Version {{version}}",
     "madeBy": "Made with 💛 by Wellbits Studio"
+  },
+  "pages": {
+    "today": "Today",
+    "spreads": "Spreads",
+    "journal": "Journal"
+  },
+  "tarot": {
+    "upright": "Upright",
+    "reversed": "Reversed",
+    "love": "Love",
+    "work": "Work & money",
+    "advice": "Advice",
+    "element": "Element",
+    "astrology": "Astrology",
+    "yesNo": "Yes or no"
+  },
+  "today": {
+    "title": "Card of the day",
+    "hint": "Take a breath, think of your day, then tap the card to turn it over.",
+    "tapToReveal": "Turn over your card of the day",
+    "openCard": "Open the full meaning",
+    "noteLabel": "Your note for today",
+    "notePlaceholder": "What does this card bring to mind?",
+    "moreAbout": "Full meaning of this card"
+  },
+  "spreads": {
+    "title": "Choose a spread",
+    "subtitle": "Hold your question in mind, then pick the layout that fits it.",
+    "cards_one": "{{count}} card",
+    "cards_other": "{{count}} cards",
+    "single": {
+      "name": "One card",
+      "about": "A quick message for a question or a moment."
+    },
+    "threeTime": {
+      "name": "Past, present, future",
+      "about": "How you got here, where you stand and where it leads."
+    },
+    "love": {
+      "name": "Love",
+      "about": "You, the other person and the bond between you."
+    },
+    "career": {
+      "name": "Career",
+      "about": "Your situation at work, the challenge and the likely outcome."
+    },
+    "mindBodySpirit": {
+      "name": "Mind, body, spirit",
+      "about": "A check-in with your whole self."
+    },
+    "yesNo": {
+      "name": "Yes or no",
+      "about": "One card answers a clear question."
+    },
+    "celtic": {
+      "name": "Celtic Cross",
+      "about": "The classic ten-card spread for a deep look at one matter."
+    }
+  },
+  "positions": {
+    "card": "The message",
+    "past": "Past",
+    "present": "Present",
+    "future": "Future",
+    "you": "You",
+    "them": "The other person",
+    "connection": "Your connection",
+    "situation": "Situation",
+    "challenge": "Challenge",
+    "outcome": "Outcome",
+    "mind": "Mind",
+    "body": "Body",
+    "spirit": "Spirit",
+    "answer": "The answer",
+    "foundation": "Foundation",
+    "goal": "What you aim for",
+    "nearFuture": "Near future",
+    "self": "Yourself",
+    "surroundings": "People around you",
+    "hopesFears": "Hopes and fears"
+  },
+  "reading": {
+    "question": "Your question (optional)",
+    "questionYesNo": "Your yes-or-no question",
+    "placeholder": "What do I need to know about…",
+    "placeholderYesNo": "Should I…?",
+    "questionHint": "Open questions work best: “What should I focus on?” rather than “Will it happen?”.",
+    "shuffle": "Shuffle the deck",
+    "shuffling": "Shuffling the deck…",
+    "reshuffle": "Shuffle again",
+    "pickCards_one": "Pick {{count}} more card",
+    "pickCards_other": "Pick {{count}} cards",
+    "cardSlot": "Card {{number}}",
+    "tapToTurn": "Tap each card to turn it over",
+    "turnAll": "Turn them all",
+    "turnCard": "Turn over the card for {{position}}",
+    "answerTitle": "The cards say",
+    "summaryTitle": "Reading the spread as a whole",
+    "summaryBalanced": "The elements are evenly balanced: no single force dominates this question.",
+    "majors_one": "One Major Arcana card appears: this touches a meaningful chapter of your life.",
+    "majors_other": "{{count}} Major Arcana cards appear: big life themes are at work here.",
+    "addNote": "Add a note to this reading",
+    "done": "Done",
+    "disclaimer": "Tarot is for reflection and entertainment, not a substitute for medical, legal or financial advice."
+  },
+  "yesNo": {
+    "yes": "Yes",
+    "no": "No",
+    "maybe": "Maybe",
+    "yesHint": "The energy is on your side.",
+    "noHint": "Not now, or not this way.",
+    "maybeHint": "It depends on what you do next."
+  },
+  "elements": {
+    "fire": "Fire",
+    "water": "Water",
+    "air": "Air",
+    "earth": "Earth",
+    "fireReading": "Fire leads this spread: passion, action and drive. Move forward, but watch for haste.",
+    "waterReading": "Water leads this spread: feelings, relationships and intuition are at the heart of it.",
+    "airReading": "Air leads this spread: thoughts, words and decisions. Clarity is the key.",
+    "earthReading": "Earth leads this spread: money, work, body and home. Practical steps matter most."
+  },
+  "astro": {
+    "sun": "Sun",
+    "moon": "Moon",
+    "mercury": "Mercury",
+    "venus": "Venus",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune",
+    "pluto": "Pluto",
+    "aries": "Aries",
+    "taurus": "Taurus",
+    "gemini": "Gemini",
+    "cancer": "Cancer",
+    "leo": "Leo",
+    "virgo": "Virgo",
+    "libra": "Libra",
+    "scorpio": "Scorpio",
+    "sagittarius": "Sagittarius",
+    "capricorn": "Capricorn",
+    "aquarius": "Aquarius",
+    "pisces": "Pisces",
+    "fire": "Fire",
+    "water": "Water",
+    "air": "Air",
+    "earth": "Earth"
+  },
+  "journal": {
+    "tab": "Journal",
+    "emptyTitle": "No readings yet",
+    "emptyBody": "Your spreads are kept here, so you can look back and see how things unfolded.",
+    "favorites": "Starred",
+    "noFavorites": "Star a reading to keep it here.",
+    "star": "Star",
+    "starred": "Starred",
+    "noteLabel": "Your reflections",
+    "notePlaceholder": "How do these cards speak to your question?",
+    "delete": "Delete reading",
+    "deleteTitle": "Delete this reading?",
+    "deleteBody": "It will be removed from your journal.",
+    "missing": "This reading is no longer here."
+  },
+  "library": {
+    "tab": "Card library",
+    "major": "Major Arcana",
+    "suits": {
+      "wands": "Wands",
+      "cups": "Cups",
+      "swords": "Swords",
+      "pentacles": "Pentacles"
+    },
+    "majorNote": "Major Arcana cards speak of life’s big lessons and turning points.",
+    "minorNote": "A {{suit}} card: Minor Arcana cards describe the day-to-day side of life."
+  },
+  "tarotSettings": {
+    "reversals": "Use reversed cards",
+    "reversalsHint": "About a third of cards land upside down, with their own meaning"
   }
 }

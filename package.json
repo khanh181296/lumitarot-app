@@ -1,9 +1,10 @@
 {
-  "name": "wellbits-app",
+  "name": "lumitarot",
   "main": "index.ts",
   "version": "1.0.0",
   "dependencies": {
-    "@expo-google-fonts/nunito": "^0.4.2",
+    "@expo-google-fonts/cormorant-garamond": "^0.4.1",
+    "@expo-google-fonts/jost": "^0.4.2",
     "@expo/metro-runtime": "~57.0.17",
     "@gorhom/bottom-sheet": "^5.2.14",
     "@hookform/resolvers": "^5.9.1",
