@@ -9,7 +9,9 @@ describe('legal documents', () => {
     const blocks = parseLegal(text)
     expect(blocks[0]).toEqual({ kind: 'title', text: `${BRAND.name} – Terms of Use` })
     expect(
-      blocks.some((block) => block.kind === 'heading' && block.text === 'Health and safety'),
+      blocks.some(
+        (block) => block.kind === 'heading' && block.text === 'For reflection and entertainment',
+      ),
     ).toBe(true)
     expect(
       parseLegal(legalText('privacy', 'vi', 'x')).some((block) => block.kind === 'bullet'),
