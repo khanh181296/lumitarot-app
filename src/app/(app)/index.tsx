@@ -88,9 +88,11 @@ export default function TableScreen() {
           horizontal
           pagingEnabled
           showsHorizontalScrollIndicator={false}
-          onMomentumScrollEnd={(event) =>
-            setPage(Math.round(event.nativeEvent.contentOffset.x / width))
-          }
+          scrollEventThrottle={64}
+          onScroll={(event) => {
+            const next = Math.round(event.nativeEvent.contentOffset.x / width)
+            if (next !== page) setPage(next)
+          }}
         >
           <View style={{ width }}>
             <TodayPage />
