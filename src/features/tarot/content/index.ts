@@ -11,6 +11,10 @@ import { ES_MAJOR } from './es-major'
 import { ES_PENTACLES } from './es-pentacles'
 import { ES_SWORDS } from './es-swords'
 import { ES_WANDS } from './es-wands'
+import { FR_MAJOR } from './fr-major'
+import { FR_MINOR } from './fr-minor'
+import { PT_MAJOR } from './pt-major'
+import { PT_MINOR } from './pt-minor'
 import type { CardText, DeckText } from './types'
 import { VI_CUPS } from './vi-cups'
 import { VI_MAJOR } from './vi-major'
@@ -45,6 +49,8 @@ export const DECK_TEXT: Record<Language, DeckText> = {
     swords: ES_SWORDS,
     pentacles: ES_PENTACLES,
   }),
+  pt: build(PT_MAJOR, PT_MINOR),
+  fr: build(FR_MAJOR, FR_MINOR),
 }
 
 /** A card's words in the given language, falling back to English */

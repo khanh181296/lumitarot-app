@@ -102,12 +102,12 @@
   "feedback": {
     "title": "Feedback box",
     "heading": "Help {{app}} grow!",
-    "subtitle": "Got an idea, found a bug or want a new dish? Leave us a note, we read every one.",
+    "subtitle": "Got an idea, found a bug or want a new spread? Leave us a note, we read every one.",
     "kindLabel": "What is it about?",
     "kinds": {
       "idea": "Idea",
       "bug": "Bug",
-      "dish": "New dish",
+      "dish": "New spread",
       "love": "Just saying hi"
     },
     "moodLabel": "How do you feel about the app?",

@@ -43,7 +43,7 @@ Use it as a daily tarot reading, tarot card meanings guide, love tarot, yes or n
 • Star the readings that matter and add your reflections
 • A reading summary shows which element leads and how many Major Arcana appear
 
-English, Tiếng Việt, Español
+English, Tiếng Việt, Español, Português, Français
 
 No account. Your readings stay on your phone.
 
@@ -88,7 +88,7 @@ Dùng làm bói bài tarot hằng ngày, tra ý nghĩa lá bài tarot, tarot tì
 • Đánh dấu sao những lần trải quan trọng và ghi suy ngẫm
 • Phần tổng quan cho biết nguyên tố nào dẫn dắt và có bao nhiêu lá Ẩn chính
 
-English, Tiếng Việt, Español
+English, Tiếng Việt, Español, Português, Français
 
 Không cần tài khoản. Các lần trải bài chỉ nằm trên điện thoại của bạn.
 
@@ -133,9 +133,95 @@ Un tarot de bolsillo en terciopelo y oro a la luz de las velas. Descubre tu cart
 • Destaca las importantes y añade tus reflexiones
 • Un resumen muestra qué elemento domina y cuántos Arcanos Mayores aparecen
 
-English, Tiếng Việt, Español
+English, Tiếng Việt, Español, Português, Français
 
 Sin cuenta. Tus tiradas se quedan en tu teléfono.
 
 El tarot es para reflexionar y entretenerse; no sustituye el consejo médico, legal ni financiero.
+```
+
+## pt (pt-BR)
+
+**Title**: Lumi Tarot: Tarô do dia
+
+**Short description**: Carta do dia, tiragens de amor e carreira, Cruz Celta e um diário de leituras
+
+**Full description**:
+
+```
+Um tarô de bolso em veludo e ouro, à luz de velas. Vire sua carta do dia toda manhã, faça sua pergunta às cartas e guarde cada tiragem no seu próprio diário.
+
+Use como tarô diário, guia de significados do tarô, tarô do amor, tarô sim ou não, tiragem da Cruz Celta ou diário de tarô.
+
+🔮 CARTA DO DIA
+• Uma carta por manhã, a mesma o dia todo
+• Toque para virar em 3D
+• Palavras-chave, significado normal e invertido, amor, trabalho e conselho
+• Escreva uma nota para lembrar depois
+
+🃏 SETE TIRAGENS
+• Uma carta para uma mensagem rápida
+• Passado, presente e futuro
+• Amor, carreira, e mente, corpo e espírito
+• Sim ou não, com uma resposta clara
+• A clássica Cruz Celta de dez cartas
+• Embaralhe e escolha suas cartas num leque
+
+📖 AS 78 CARTAS
+• Todos os Arcanos Maiores e Menores da tradição Rider–Waite–Smith
+• Ilustrações originais feitas para o Lumi Tarot
+• Significados normal e invertido, elemento, astrologia e tendência sim/não
+
+✍️ DIÁRIO DE LEITURAS
+• Cada tiragem fica salva com a pergunta e as cartas
+• Favorite as importantes e anote suas reflexões
+
+English, Tiếng Việt, Español, Português, Français
+
+Sem conta. Suas tiragens ficam no seu celular.
+
+O tarô é para reflexão e entretenimento; não substitui conselhos médicos, jurídicos ou financeiros.
+```
+
+## fr (fr-FR)
+
+**Title**: Lumi Tarot : Tirage du jour
+
+**Short description**: Carte du jour, tirages amour et travail, Croix celtique et journal de tirages
+
+**Full description**:
+
+```
+Un tarot de poche en velours et or, à la lueur des bougies. Retournez votre carte du jour chaque matin, posez votre question aux cartes et gardez chaque tirage dans votre journal.
+
+Utilisez-le comme tarot du jour, guide des significations, tarot de l’amour, tarot oui ou non, tirage en Croix celtique ou journal de tarot.
+
+🔮 CARTE DU JOUR
+• Une carte chaque matin, la même toute la journée
+• Touchez-la pour la retourner en 3D
+• Mots-clés, sens à l’endroit et inversé, amour, travail et conseil
+• Notez vos impressions pour y revenir
+
+🃏 SEPT TIRAGES
+• Une carte pour un message rapide
+• Passé, présent, futur
+• Amour, carrière, et esprit, corps, âme
+• Oui ou non, avec une réponse claire
+• La Croix celtique classique en dix cartes
+• Mélangez puis choisissez vos cartes dans l’éventail
+
+📖 LES 78 CARTES
+• Tous les Arcanes majeurs et mineurs de la tradition Rider–Waite–Smith
+• Illustrations originales créées pour Lumi Tarot
+• Sens à l’endroit et inversé, élément, astrologie et tendance oui/non
+
+✍️ JOURNAL DE TIRAGES
+• Chaque tirage est gardé avec sa question et ses cartes
+• Mettez en favori ceux qui comptent et ajoutez vos réflexions
+
+English, Tiếng Việt, Español, Português, Français
+
+Sans compte. Vos tirages restent sur votre téléphone.
+
+Le tarot sert à la réflexion et au divertissement ; il ne remplace pas un avis médical, juridique ou financier.
 ```

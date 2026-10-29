@@ -102,12 +102,12 @@
   "feedback": {
     "title": "Buzón de sugerencias",
     "heading": "¡Ayuda a {{app}} a crecer!",
-    "subtitle": "¿Tienes una idea, un error o quieres un plato nuevo? Déjanos una nota, las leemos todas.",
+    "subtitle": "¿Tienes una idea, encontraste un error o quieres una tirada nueva? Déjanos una nota, las leemos todas.",
     "kindLabel": "¿Sobre qué es?",
     "kinds": {
       "idea": "Idea",
       "bug": "Error",
-      "dish": "Plato nuevo",
+      "dish": "Nueva tirada",
       "love": "Solo saludar"
     },
     "moodLabel": "¿Qué te parece la app?",

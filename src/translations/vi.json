@@ -102,12 +102,12 @@
   "feedback": {
     "title": "Hòm thư góp ý",
     "heading": "Cùng {{app}} lớn lên nhé!",
-    "subtitle": "Có ý tưởng, gặp lỗi hay muốn thêm món? Gửi một lời nhắn, tụi mình đọc hết.",
+    "subtitle": "Có ý tưởng, gặp lỗi hay muốn thêm kiểu trải bài mới? Để lại lời nhắn nhé, chúng mình đọc hết.",
     "kindLabel": "Bạn muốn góp ý về",
     "kinds": {
       "idea": "Ý tưởng",
       "bug": "Báo lỗi",
-      "dish": "Món mới",
+      "dish": "Kiểu trải mới",
       "love": "Gửi lời yêu"
     },
     "moodLabel": "Bạn thấy app thế nào?",

@@ -1,0 +1,296 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "retry": "Réessayer",
+    "loading": "Chargement…",
+    "back": "Retour",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "close": "Fermer",
+    "clear": "Effacer",
+    "done": "Terminé",
+    "dateFormatHint": "Saisissez la date au format AAAA-MM-JJ",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min",
+    "servings_one": "{{count}} portion",
+    "servings_other": "{{count}} portions"
+  },
+  "tabs": {
+    "home": "Accueil",
+    "settings": "Réglages"
+  },
+  "settings": {
+    "title": "Réglages",
+    "appearance": "Apparence",
+    "language": "Langue",
+    "version": "Version",
+    "environment": "Environnement",
+    "colorScheme": {
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "reminders": "Rappel quotidien",
+    "remindersHint": "Un rappel le matin pour votre carte du jour",
+    "remindersDenied": "Les notifications sont désactivées. Activez-les dans les réglages du téléphone.",
+    "privacy": "Confidentialité des annonces",
+    "premium": "{{app}} Plus",
+    "music": "Musique de fond",
+    "musicHint": "Des airs doux pendant que vous utilisez l’app",
+    "effects": "Effets sonores",
+    "licenses": "Licences open source",
+    "licensesHint": "{{app}} est construit avec ces bibliothèques et ressources. Merci à leurs auteurs.",
+    "privacyPolicy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "deleteData": "Supprimer toutes mes données",
+    "deleteDataConfirm": "Supprimer toutes vos données ?",
+    "deleteDataMessage": "Toutes vos données et réglages sur ce téléphone seront supprimés définitivement.",
+    "about": "À propos"
+  },
+  "reminders": {
+    "title": "Votre carte du jour vous attend 🔮",
+    "body": "Retournez-la et découvrez ce que vous réserve la journée."
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire"
+  },
+  "errors": {
+    "network": "Pas de connexion internet. Vérifiez votre réseau.",
+    "timeout": "La requête a pris trop de temps. Réessayez.",
+    "unauthorized": "Votre session a expiré.",
+    "server": "Le serveur a rencontré un problème. Réessayez plus tard.",
+    "unknown": "Une erreur s’est produite. Réessayez.",
+    "notFound": "Cet écran n’existe pas.",
+    "goHome": "Aller à l’accueil",
+    "boundaryTitle": "Une erreur s’est produite"
+  },
+  "states": {
+    "errorTitle": "Impossible de charger",
+    "offline": "Vous êtes hors ligne",
+    "emptyTitle": "Rien ici pour l’instant"
+  },
+  "ota": {
+    "title": "Mise à jour prête",
+    "message": "Une nouvelle version a été téléchargée. Redémarrer pour l’utiliser ?",
+    "restart": "Redémarrer",
+    "later": "Plus tard"
+  },
+  "premium": {
+    "title": "{{app}} Plus",
+    "subtitle": "Soutenez une petite app indépendante et utilisez-la sans publicité.",
+    "benefits": {
+      "noAds": "Aucune publicité, jamais",
+      "support": "Soutenez de nouvelles fonctions et langues"
+    },
+    "buy": "Passer à Plus",
+    "restore": "Restaurer l’achat",
+    "comingSoon": "Plus ouvrira quand l’app sera sur le store. Merci de votre patience !",
+    "active": "Vous êtes membre Plus 💛"
+  },
+  "welcome": {
+    "languageTitle": "Bienvenue dans {{app}}",
+    "languageHint": "Votre tarot de poche : une carte chaque matin et des tirages pour chaque question. Choisissez votre langue.",
+    "remindersHint": "Votre carte du jour, chaque matin",
+    "next": "Suivant",
+    "start": "C’est parti !"
+  },
+  "legal": {
+    "contactInApp": "l’adresse de contact sur la page du store"
+  },
+  "feedback": {
+    "title": "Boîte à idées",
+    "heading": "Aidez {{app}} à grandir !",
+    "subtitle": "Une idée, un bug ou envie d’un nouveau tirage ? Laissez-nous un mot, nous les lisons tous.",
+    "kindLabel": "De quoi s’agit-il ?",
+    "kinds": {
+      "idea": "Idée",
+      "bug": "Bug",
+      "dish": "Nouveau tirage",
+      "love": "Juste un petit coucou"
+    },
+    "moodLabel": "Que pensez-vous de l’app ?",
+    "placeholder": "Écrivez votre mot ici…",
+    "send": "Envoyer",
+    "privacy": "Votre mot s’ouvre dans votre app e-mail. Nous ne l’utilisons que pour améliorer {{app}}.",
+    "noEmail": "La boîte à idées n’est pas encore configurée.",
+    "noMailApp": "Aucune app e-mail trouvée. Écrivez-nous à {{email}}"
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "madeBy": "Fait avec 💛 par Wellbits Studio"
+  },
+  "pages": {
+    "today": "Aujourd’hui",
+    "spreads": "Tirages",
+    "journal": "Journal"
+  },
+  "tarot": {
+    "upright": "À l’endroit",
+    "reversed": "Inversée",
+    "love": "Amour",
+    "work": "Travail et argent",
+    "advice": "Conseil",
+    "element": "Élément",
+    "astrology": "Astrologie",
+    "yesNo": "Oui ou non"
+  },
+  "today": {
+    "title": "Carte du jour",
+    "hint": "Respirez, pensez à votre journée, puis touchez la carte pour la retourner.",
+    "tapToReveal": "Retourner votre carte du jour",
+    "openCard": "Voir la signification complète",
+    "noteLabel": "Votre note du jour",
+    "notePlaceholder": "Que vous inspire cette carte ?",
+    "moreAbout": "Signification complète de cette carte"
+  },
+  "spreads": {
+    "title": "Choisissez un tirage",
+    "subtitle": "Gardez votre question en tête, puis choisissez le tirage qui lui convient.",
+    "cards_one": "{{count}} carte",
+    "cards_other": "{{count}} cartes",
+    "single": { "name": "Une carte", "about": "Un message rapide pour une question ou un moment." },
+    "threeTime": {
+      "name": "Passé, présent, futur",
+      "about": "Comment vous en êtes arrivé là, où vous en êtes et où cela mène."
+    },
+    "love": { "name": "Amour", "about": "Vous, l’autre personne et le lien entre vous." },
+    "career": {
+      "name": "Carrière",
+      "about": "Votre situation au travail, le défi et l’issue probable."
+    },
+    "mindBodySpirit": {
+      "name": "Esprit, corps, âme",
+      "about": "Un regard sur votre être tout entier."
+    },
+    "yesNo": { "name": "Oui ou non", "about": "Une carte répond à une question claire." },
+    "celtic": {
+      "name": "Croix celtique",
+      "about": "Le tirage classique en dix cartes pour explorer une question en profondeur."
+    }
+  },
+  "positions": {
+    "card": "Le message",
+    "past": "Passé",
+    "present": "Présent",
+    "future": "Futur",
+    "you": "Vous",
+    "them": "L’autre personne",
+    "connection": "Votre lien",
+    "situation": "Situation",
+    "challenge": "Défi",
+    "outcome": "Issue",
+    "mind": "Esprit",
+    "body": "Corps",
+    "spirit": "Âme",
+    "answer": "La réponse",
+    "foundation": "Fondation",
+    "goal": "Ce que vous visez",
+    "nearFuture": "Futur proche",
+    "self": "Vous-même",
+    "surroundings": "Votre entourage",
+    "hopesFears": "Espoirs et craintes"
+  },
+  "reading": {
+    "question": "Votre question (facultatif)",
+    "questionYesNo": "Votre question oui ou non",
+    "placeholder": "Que dois-je savoir sur…",
+    "placeholderYesNo": "Devrais-je… ?",
+    "questionHint": "Les questions ouvertes marchent mieux : « Sur quoi dois-je me concentrer ? » plutôt que « Est-ce que ça va arriver ? ».",
+    "shuffle": "Mélanger le jeu",
+    "shuffling": "Mélange en cours…",
+    "reshuffle": "Mélanger à nouveau",
+    "pickCards_one": "Choisissez encore {{count}} carte",
+    "pickCards_other": "Choisissez {{count}} cartes",
+    "cardSlot": "Carte {{number}}",
+    "tapToTurn": "Touchez chaque carte pour la retourner",
+    "turnAll": "Tout retourner",
+    "turnCard": "Retourner la carte de {{position}}",
+    "answerTitle": "Les cartes disent",
+    "summaryTitle": "Le tirage dans son ensemble",
+    "summaryBalanced": "Les éléments sont équilibrés : aucune force ne domine cette question.",
+    "majors_one": "Un Arcane majeur apparaît : cela touche un chapitre important de votre vie.",
+    "majors_other": "{{count}} Arcanes majeurs apparaissent : de grands thèmes de vie sont à l’œuvre.",
+    "addNote": "Ajouter une note à ce tirage",
+    "done": "Terminé",
+    "disclaimer": "Le tarot sert à la réflexion et au divertissement ; il ne remplace pas un avis médical, juridique ou financier."
+  },
+  "yesNo": {
+    "yes": "Oui",
+    "no": "Non",
+    "maybe": "Peut-être",
+    "yesHint": "L’énergie est de votre côté.",
+    "noHint": "Pas maintenant, ou pas de cette façon.",
+    "maybeHint": "Cela dépend de ce que vous ferez ensuite."
+  },
+  "elements": {
+    "fire": "Feu",
+    "water": "Eau",
+    "air": "Air",
+    "earth": "Terre",
+    "fireReading": "Le feu guide ce tirage : passion, action et élan. Avancez, mais sans précipitation.",
+    "waterReading": "L’eau guide ce tirage : émotions, relations et intuition sont au cœur de la question.",
+    "airReading": "L’air guide ce tirage : pensées, paroles et décisions. La clarté est la clé.",
+    "earthReading": "La terre guide ce tirage : argent, travail, corps et foyer. Les pas concrets comptent le plus."
+  },
+  "astro": {
+    "sun": "Soleil",
+    "moon": "Lune",
+    "mercury": "Mercure",
+    "venus": "Vénus",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturne",
+    "uranus": "Uranus",
+    "neptune": "Neptune",
+    "pluto": "Pluton",
+    "aries": "Bélier",
+    "taurus": "Taureau",
+    "gemini": "Gémeaux",
+    "cancer": "Cancer",
+    "leo": "Lion",
+    "virgo": "Vierge",
+    "libra": "Balance",
+    "scorpio": "Scorpion",
+    "sagittarius": "Sagittaire",
+    "capricorn": "Capricorne",
+    "aquarius": "Verseau",
+    "pisces": "Poissons",
+    "fire": "Feu",
+    "water": "Eau",
+    "air": "Air",
+    "earth": "Terre"
+  },
+  "journal": {
+    "tab": "Journal",
+    "emptyTitle": "Aucun tirage pour l’instant",
+    "emptyBody": "Vos tirages sont gardés ici pour voir comment les choses ont évolué.",
+    "favorites": "Favoris",
+    "noFavorites": "Ajoutez une étoile à un tirage pour le garder ici.",
+    "star": "Mettre en favori",
+    "starred": "En favori",
+    "noteLabel": "Vos réflexions",
+    "notePlaceholder": "Que disent ces cartes de votre question ?",
+    "delete": "Supprimer le tirage",
+    "deleteTitle": "Supprimer ce tirage ?",
+    "deleteBody": "Il sera retiré de votre journal.",
+    "missing": "Ce tirage n’existe plus."
+  },
+  "library": {
+    "tab": "Bibliothèque",
+    "major": "Arcanes majeurs",
+    "suits": {
+      "wands": "Bâtons",
+      "cups": "Coupes",
+      "swords": "Épées",
+      "pentacles": "Deniers"
+    },
+    "majorNote": "Les Arcanes majeurs parlent des grandes leçons et des tournants de la vie.",
+    "minorNote": "Une carte de {{suit}} : les Arcanes mineurs décrivent le quotidien."
+  },
+  "tarotSettings": {
+    "reversals": "Utiliser les cartes inversées",
+    "reversalsHint": "Environ un tiers des cartes sortent à l’envers, avec leur propre sens"
+  }
+}
