@@ -89,7 +89,7 @@ export default function ReadingScreen() {
 
   const shuffle = () => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
-    playEffect('whoosh')
+    playEffect('shuffle')
     setCards(draw(positions.length, Math.random, reversals))
     setPicked([])
     setStep('shuffle')
@@ -99,7 +99,7 @@ export default function ReadingScreen() {
   const pick = (slot: number) => {
     if (picked.includes(slot) || picked.length >= positions.length) return
     void Haptics.selectionAsync()
-    playEffect('tap')
+    playEffect('flip')
     const next = [...picked, slot]
     setPicked(next)
     if (next.length === positions.length) {
@@ -112,7 +112,7 @@ export default function ReadingScreen() {
 
   const show = (next: boolean[]) => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)
-    playEffect('badge')
+    playEffect('chime')
     setShown(next)
     if (next.every(Boolean) && !savedId) {
       const id = useTarotStore.getState().saveReading({ spread, question: question.trim(), cards })

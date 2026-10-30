@@ -49,7 +49,7 @@ export function TodayPage() {
       return
     }
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-    playEffect('badge')
+    playEffect('chime')
     useTarotStore.getState().revealDaily(today)
   }
 

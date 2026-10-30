@@ -15,6 +15,9 @@ const EFFECT_VOLUME: Record<SoundEffect, number> = {
   timer: 0.9,
   badge: 0.7,
   whoosh: 0.45,
+  flip: 0.6,
+  shuffle: 0.6,
+  chime: 0.55,
 }
 
 let ready = false
