@@ -3,15 +3,15 @@ import '@/lib/theme/interop'
 import '@/lib/i18n'
 
 import {
+  BeVietnamPro_400Regular,
+  BeVietnamPro_500Medium,
+  BeVietnamPro_600SemiBold,
+  useFonts,
+} from '@expo-google-fonts/be-vietnam-pro'
+import {
   CormorantGaramond_600SemiBold,
   CormorantGaramond_700Bold,
 } from '@expo-google-fonts/cormorant-garamond'
-import {
-  Jost_400Regular,
-  Jost_500Medium,
-  Jost_600SemiBold,
-  useFonts,
-} from '@expo-google-fonts/jost'
 import { type Href, router, Stack, useNavigationContainerRef, usePathname } from 'expo-router'
 import * as SplashScreen from 'expo-splash-screen'
 import { useEffect } from 'react'
@@ -50,9 +50,9 @@ function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
     CormorantGaramond_600SemiBold,
     CormorantGaramond_700Bold,
-    Jost_400Regular,
-    Jost_500Medium,
-    Jost_600SemiBold,
+    BeVietnamPro_400Regular,
+    BeVietnamPro_500Medium,
+    BeVietnamPro_600SemiBold,
   })
   useOtaUpdates()
 

@@ -25,6 +25,8 @@ export default function TableScreen() {
   const { colors, scheme } = useThemeColors()
   const pager = useRef<ScrollView>(null)
   const [page, setPage] = useState(0)
+  // Each page needs a fixed height so its own vertical scroll works inside the horizontal pager
+  const [pageHeight, setPageHeight] = useState(0)
 
   const go = (index: number) => {
     void Haptics.selectionAsync()
@@ -86,6 +88,8 @@ export default function TableScreen() {
         <ScrollView
           ref={pager}
           horizontal
+          style={{ flex: 1 }}
+          onLayout={(event) => setPageHeight(event.nativeEvent.layout.height)}
           pagingEnabled
           showsHorizontalScrollIndicator={false}
           scrollEventThrottle={64}
@@ -94,13 +98,13 @@ export default function TableScreen() {
             if (next !== page) setPage(next)
           }}
         >
-          <View style={{ width }}>
+          <View style={{ width, height: pageHeight }}>
             <TodayPage />
           </View>
-          <View style={{ width }}>
+          <View style={{ width, height: pageHeight }}>
             <SpreadsPage />
           </View>
-          <View style={{ width }}>
+          <View style={{ width, height: pageHeight }}>
             <JournalPage />
           </View>
         </ScrollView>

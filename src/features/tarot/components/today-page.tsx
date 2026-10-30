@@ -80,32 +80,34 @@ export function TodayPage() {
           {t('today.hint')}
         </Text>
       ) : (
-        <Animated.View entering={entering(FadeInDown.duration(500))} className="w-full gap-5">
-          <CardMeaning drawn={drawn} />
-          <View className="gap-2">
-            <Text variant="label" tone="muted">
-              {t('today.noteLabel')}
-            </Text>
-            <TextInput
-              value={note}
-              maxLength={MAX_NOTE}
-              multiline
-              placeholder={t('today.notePlaceholder')}
-              placeholderTextColor={colors['muted-foreground']}
-              selectionColor={colors.primary}
-              onChangeText={(value) => {
-                setNote(value)
-                useTarotStore.getState().setDailyNote(today, value)
-              }}
-              className="min-h-24 rounded-2xl border border-border bg-card/60 p-4 font-sans text-base text-foreground"
-              style={{ textAlignVertical: 'top' }}
+        <Animated.View entering={entering(FadeInDown.duration(500))}>
+          <View className="w-full gap-5">
+            <CardMeaning drawn={drawn} />
+            <View className="gap-2">
+              <Text variant="label" tone="muted">
+                {t('today.noteLabel')}
+              </Text>
+              <TextInput
+                value={note}
+                maxLength={MAX_NOTE}
+                multiline
+                placeholder={t('today.notePlaceholder')}
+                placeholderTextColor={colors['muted-foreground']}
+                selectionColor={colors.primary}
+                onChangeText={(value) => {
+                  setNote(value)
+                  useTarotStore.getState().setDailyNote(today, value)
+                }}
+                className="min-h-24 rounded-2xl border border-border bg-card/60 p-4 font-sans text-base text-foreground"
+                style={{ textAlignVertical: 'top' }}
+              />
+            </View>
+            <Button
+              variant="outline"
+              label={t('today.moreAbout')}
+              onPress={() => router.push({ pathname: '/card/[id]', params: { id: drawn.id } })}
             />
           </View>
-          <Button
-            variant="outline"
-            label={t('today.moreAbout')}
-            onPress={() => router.push({ pathname: '/card/[id]', params: { id: drawn.id } })}
-          />
         </Animated.View>
       )}
     </ScrollView>

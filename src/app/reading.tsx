@@ -132,41 +132,43 @@ export default function ReadingScreen() {
   return (
     <SubScreen title={t(`spreads.${spread}.name`)} onBack={() => void leave()}>
       {step === 'ask' && (
-        <Animated.View entering={entering(FadeIn)} className="gap-5">
-          <Text tone="muted" className="text-center">
-            {t(`spreads.${spread}.about`)}
-          </Text>
-          <View className="flex-row flex-wrap justify-center gap-2">
-            {positions.map((position, index) => (
-              <View key={position} className="rounded-full border border-border px-3 py-1">
-                <Text variant="caption">
-                  {index + 1}. {t(`positions.${position}`)}
-                </Text>
-              </View>
-            ))}
-          </View>
-          <View className="gap-2">
-            <Text variant="label">
-              {spread === 'yesNo' ? t('reading.questionYesNo') : t('reading.question')}
+        <Animated.View entering={entering(FadeIn)}>
+          <View className="gap-5">
+            <Text tone="muted" className="text-center">
+              {t(`spreads.${spread}.about`)}
             </Text>
-            <TextInput
-              value={question}
-              onChangeText={setQuestion}
-              maxLength={MAX_QUESTION}
-              multiline
-              placeholder={t(
-                spread === 'yesNo' ? 'reading.placeholderYesNo' : 'reading.placeholder',
-              )}
-              placeholderTextColor={colors['muted-foreground']}
-              selectionColor={colors.primary}
-              className="min-h-20 rounded-2xl border border-border bg-card/60 p-4 font-sans text-base text-foreground"
-              style={{ textAlignVertical: 'top' }}
-            />
-            <Text variant="caption" tone="muted">
-              {t('reading.questionHint')}
-            </Text>
+            <View className="flex-row flex-wrap justify-center gap-2">
+              {positions.map((position, index) => (
+                <View key={position} className="rounded-full border border-border px-3 py-1">
+                  <Text variant="caption">
+                    {index + 1}. {t(`positions.${position}`)}
+                  </Text>
+                </View>
+              ))}
+            </View>
+            <View className="gap-2">
+              <Text variant="label">
+                {spread === 'yesNo' ? t('reading.questionYesNo') : t('reading.question')}
+              </Text>
+              <TextInput
+                value={question}
+                onChangeText={setQuestion}
+                maxLength={MAX_QUESTION}
+                multiline
+                placeholder={t(
+                  spread === 'yesNo' ? 'reading.placeholderYesNo' : 'reading.placeholder',
+                )}
+                placeholderTextColor={colors['muted-foreground']}
+                selectionColor={colors.primary}
+                className="min-h-20 rounded-2xl border border-border bg-card/60 p-4 font-sans text-base text-foreground"
+                style={{ textAlignVertical: 'top' }}
+              />
+              <Text variant="caption" tone="muted">
+                {t('reading.questionHint')}
+              </Text>
+            </View>
+            <Button size="lg" label={t('reading.shuffle')} onPress={shuffle} />
           </View>
-          <Button size="lg" label={t('reading.shuffle')} onPress={shuffle} />
         </Animated.View>
       )}
 
@@ -264,44 +266,46 @@ function Fan({
   const spreadAngle = 70
   const radius = width * 1.05
   return (
-    <Animated.View entering={entering(FadeIn)} className="items-center gap-4">
-      <Text className="text-center font-serif text-xl">
-        {t('reading.pickCards', { count: need - picked.length })}
-      </Text>
-      <View style={{ width: '100%', height: cardWidth * 1.71 + 90 }}>
-        {Array.from({ length: count }, (_, slot) => {
-          const angle = -spreadAngle / 2 + (spreadAngle * slot) / (count - 1)
-          const rad = (angle * Math.PI) / 180
-          const chosen = picked.includes(slot)
-          return (
-            <Pressable
-              key={slot}
-              accessibilityRole="button"
-              accessibilityLabel={t('reading.cardSlot', { number: slot + 1 })}
-              onPress={() => onPick(slot)}
-              disabled={chosen}
-              style={{
-                position: 'absolute',
-                left: width / 2 - 20 - cardWidth / 2 + Math.sin(rad) * radius * 0.42,
-                top: 40 + (1 - Math.cos(rad)) * radius * 0.42 - (chosen ? 34 : 0),
-                transform: [{ rotate: `${angle}deg` }],
-                opacity: chosen ? 0.35 : 1,
-              }}
-            >
-              <CardBack width={cardWidth} />
-            </Pressable>
-          )
-        })}
+    <Animated.View entering={entering(FadeIn)}>
+      <View className="items-center gap-4">
+        <Text className="text-center font-serif text-xl">
+          {t('reading.pickCards', { count: need - picked.length })}
+        </Text>
+        <View style={{ width: '100%', height: cardWidth * 1.71 + 90 }}>
+          {Array.from({ length: count }, (_, slot) => {
+            const angle = -spreadAngle / 2 + (spreadAngle * slot) / (count - 1)
+            const rad = (angle * Math.PI) / 180
+            const chosen = picked.includes(slot)
+            return (
+              <Pressable
+                key={slot}
+                accessibilityRole="button"
+                accessibilityLabel={t('reading.cardSlot', { number: slot + 1 })}
+                onPress={() => onPick(slot)}
+                disabled={chosen}
+                style={{
+                  position: 'absolute',
+                  left: width / 2 - 20 - cardWidth / 2 + Math.sin(rad) * radius * 0.42,
+                  top: 40 + (1 - Math.cos(rad)) * radius * 0.42 - (chosen ? 34 : 0),
+                  transform: [{ rotate: `${angle}deg` }],
+                  opacity: chosen ? 0.35 : 1,
+                }}
+              >
+                <CardBack width={cardWidth} />
+              </Pressable>
+            )
+          })}
+        </View>
+        <View className="w-full flex-row justify-center gap-2">
+          {Array.from({ length: need }, (_, i) => (
+            <View
+              key={i}
+              className={cn('size-2.5 rounded-full', i < picked.length ? 'bg-gold' : 'bg-border')}
+            />
+          ))}
+        </View>
+        <Button variant="ghost" label={t('reading.reshuffle')} onPress={onReshuffle} />
       </View>
-      <View className="w-full flex-row justify-center gap-2">
-        {Array.from({ length: need }, (_, i) => (
-          <View
-            key={i}
-            className={cn('size-2.5 rounded-full', i < picked.length ? 'bg-gold' : 'bg-border')}
-          />
-        ))}
-      </View>
-      <Button variant="ghost" label={t('reading.reshuffle')} onPress={onReshuffle} />
     </Animated.View>
   )
 }
@@ -366,55 +370,57 @@ function Reveal({
           <Button variant="outline" label={t('reading.turnAll')} onPress={onTurnAll} />
         </View>
       ) : (
-        <Animated.View entering={entering(FadeInDown.duration(500))} className="gap-8">
-          {answer && (
-            <View className="items-center gap-1 rounded-2xl border border-gold/60 bg-gold/10 p-5">
-              <Text variant="label" className="uppercase tracking-[3px] text-gold">
-                {t('reading.answerTitle')}
-              </Text>
-              <Text className="font-serif-bold text-4xl">{t(`yesNo.${answer}`)}</Text>
-              <Text tone="muted" className="text-center">
-                {t(`yesNo.${answer}Hint`)}
-              </Text>
-            </View>
-          )}
-          {cards.map((drawn, index) => (
-            <CardMeaning
-              key={drawn.id}
-              drawn={drawn}
-              position={`${index + 1}. ${t(`positions.${positions[index]!}`)}`}
-              compact={positions.length > 3}
-            />
-          ))}
-          {cards.length > 1 && (
-            <View className="gap-2 rounded-2xl border border-border bg-card/60 p-5">
-              <Text variant="h3">{t('reading.summaryTitle')}</Text>
-              <Text className="leading-6">
-                {balance.dominant
-                  ? t(`elements.${balance.dominant}Reading`)
-                  : t('reading.summaryBalanced')}
-              </Text>
-              {balance.majors > 0 && (
-                <Text tone="muted" className="leading-6">
-                  {t('reading.majors', { count: balance.majors })}
+        <Animated.View entering={entering(FadeInDown.duration(500))}>
+          <View className="gap-8">
+            {answer && (
+              <View className="items-center gap-1 rounded-2xl border border-gold/60 bg-gold/10 p-5">
+                <Text variant="label" className="uppercase tracking-[3px] text-gold">
+                  {t('reading.answerTitle')}
                 </Text>
-              )}
-            </View>
-          )}
-          <View className="gap-3">
-            {savedId && (
-              <Button
-                variant="outline"
-                label={t('reading.addNote')}
-                onPress={() =>
-                  router.replace({ pathname: '/journal/[id]', params: { id: savedId } })
-                }
-              />
+                <Text className="font-serif-bold text-4xl">{t(`yesNo.${answer}`)}</Text>
+                <Text tone="muted" className="text-center">
+                  {t(`yesNo.${answer}Hint`)}
+                </Text>
+              </View>
             )}
-            <Button label={t('reading.done')} onPress={() => router.back()} />
-            <Text variant="caption" tone="muted" className="text-center">
-              {t('reading.disclaimer')}
-            </Text>
+            {cards.map((drawn, index) => (
+              <CardMeaning
+                key={drawn.id}
+                drawn={drawn}
+                position={`${index + 1}. ${t(`positions.${positions[index]!}`)}`}
+                compact={positions.length > 3}
+              />
+            ))}
+            {cards.length > 1 && (
+              <View className="gap-2 rounded-2xl border border-border bg-card/60 p-5">
+                <Text variant="h3">{t('reading.summaryTitle')}</Text>
+                <Text className="leading-6">
+                  {balance.dominant
+                    ? t(`elements.${balance.dominant}Reading`)
+                    : t('reading.summaryBalanced')}
+                </Text>
+                {balance.majors > 0 && (
+                  <Text tone="muted" className="leading-6">
+                    {t('reading.majors', { count: balance.majors })}
+                  </Text>
+                )}
+              </View>
+            )}
+            <View className="gap-3">
+              {savedId && (
+                <Button
+                  variant="outline"
+                  label={t('reading.addNote')}
+                  onPress={() =>
+                    router.replace({ pathname: '/journal/[id]', params: { id: savedId } })
+                  }
+                />
+              )}
+              <Button label={t('reading.done')} onPress={() => router.back()} />
+              <Text variant="caption" tone="muted" className="text-center">
+                {t('reading.disclaimer')}
+              </Text>
+            </View>
           </View>
         </Animated.View>
       )}

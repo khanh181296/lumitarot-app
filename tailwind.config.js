@@ -50,9 +50,9 @@ module.exports = {
       fontFamily: {
         serif: ['CormorantGaramond_600SemiBold'],
         'serif-bold': ['CormorantGaramond_700Bold'],
-        sans: ['Jost_400Regular'],
-        'sans-medium': ['Jost_500Medium'],
-        'sans-semibold': ['Jost_600SemiBold'],
+        sans: ['BeVietnamPro_400Regular'],
+        'sans-medium': ['BeVietnamPro_500Medium'],
+        'sans-semibold': ['BeVietnamPro_600SemiBold'],
       },
     },
   },
